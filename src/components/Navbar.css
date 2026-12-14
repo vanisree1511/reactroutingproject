@@ -1,0 +1,27 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.nav{
+    border: 2px solid black;
+    height: 50px;
+    width: 100%;
+    background-color: rgba(17, 16, 16, 0.936);
+}
+.parent {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.navlink{
+    text-decoration-line: none;
+    color: white;
+}
+li{
+    padding-top: 10px;
+}
+.navlink:hover{
+    color: rgb(166, 173, 180);
+}
